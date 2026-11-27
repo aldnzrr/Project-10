@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#001a0b">
+  <meta name="description" content="Arunika Retreat — a boutique hotel for slow living and quiet luxury in the highlands of Munduk, Bali.">
+  <title>Arunika Retreat | Slow Living & Luxury Hospitality</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <!-- Loader -->
+  <div class="page-loader" id="page-loader" role="status" aria-label="Loading Arunika Retreat">
+    <div class="loader-mark">
+      <span class="lm-sans">arunika</span><span class="lm-line"></span><span class="lm-serif">retreat</span>
+    </div>
+    <span class="loader-percent" id="loader-percent">0%</span>
+  </div>
+
+  <a class="skip-link" href="#story">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="glass-nav" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#story">Our story</a>
+      <a href="#philosophy">Philosophy</a>
+      <a href="#rooms">Rooms</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#stay">Stay</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero" aria-label="Arunika interactive canvas">
+      <div id="hero-canvas" class="hero-canvas" tabindex="0" aria-label="Drag to explore. Use arrow keys to pan.">
+        <div id="canvas-world" class="canvas-world"></div>
+      </div>
+      <div class="hero-copy">
+        <h1 class="hero-wordmark"><span class="wm-sans">arunika</span><span class="wm-line"></span><span class="wm-serif">retreat</span></h1>
+        <p class="hero-statement">
+          <span class="hero-line"><span>Slow mornings,</span></span>
+          <span class="hero-line"><span>quiet luxury &amp;</span></span>
+          <span class="hero-line"><span>unhurried living</span></span>
+        </p>
+      </div>
+      <details class="hero-explore">
+        <summary>Explore the retreat</summary>
+        <div class="hero-pan-controls" role="group" aria-label="Move the canvas">
+          <button type="button" data-pan="left" aria-label="Pan left">←</button>
+          <button type="button" data-pan="up" aria-label="Pan up">↑</button>
+          <button type="button" data-pan="reset">Reset</button>
+          <button type="button" data-pan="down" aria-label="Pan down">↓</button>
+          <button type="button" data-pan="right" aria-label="Pan right">→</button>
+        </div>
+      </details>
+      <div class="hero-bottom"><a href="#story" class="scroll-hint">Scroll to unwind</a></div>
+    </section>
+
+    <!-- STORY -->
+    <section id="story" class="about">
+      <p class="section-eyebrow about-eyebrow reveal">Our story</p>
+      <p class="about-copy" id="about-copy">Arunika is a hideaway of twelve residences above the misty valleys of Munduk, where the days follow the sun, every meal begins in the garden, and our hosts remember how you take your tea. A place to slow down, breathe deeply and simply be.</p>
+      <div class="ghost-cursor" id="ghost-cursor" aria-hidden="true">
+        <svg width="18" height="20" viewBox="0 0 18 20"><path d="M1 1l15 7.5-6.6 1.7L6 18z" fill="currentColor" stroke="#001a0b" stroke-width="1"/></svg>
+        <span class="cursor-label">Ayu · Host</span>
+      </div>
+      <div class="visitor-cursor" id="visitor-cursor" aria-hidden="true">
+        <svg width="18" height="20" viewBox="0 0 18 20"><path d="M1 1l15 7.5-6.6 1.7L6 18z" fill="currentColor" stroke="#001a0b" stroke-width="1"/></svg>
+        <span class="cursor-label">You, arriving</span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="origins" aria-label="What we offer">
+      <p class="reveal">Twelve residences · One valley · No rush</p>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Forest bathing</span><i>✦</i><span>Sunrise tea</span><i>✦</i><span>Garden-to-table</span><i>✦</i><span>Hot stone rituals</span><i>✦</i><span>Private plunge pools</span><i>✦</i><span>Slow mornings</span><i>✦</i><span>Rice terrace walks</span><i>✦</i><span>Personal hosts</span><i>✦</i>
+          <span>Forest bathing</span><i>✦</i><span>Sunrise tea</span><i>✦</i><span>Garden-to-table</span><i>✦</i><span>Hot stone rituals</span><i>✦</i><span>Private plunge pools</span><i>✦</i><span>Slow mornings</span><i>✦</i><span>Rice terrace walks</span><i>✦</i><span>Personal hosts</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section id="philosophy" class="principles">
+      <p class="section-eyebrow reveal">Our philosophy</p>
+      <ol class="principle-list" id="principle-list"></ol>
+      <div class="principle-float" id="principle-float" aria-hidden="true"><img alt=""></div>
+    </section>
+
+    <!-- ROOMS -->
+    <section id="rooms" class="rooms section-space">
+      <p class="section-eyebrow reveal">Rooms &amp; residences</p>
+      <div class="room-layout">
+        <div class="room-copy">
+          <span class="sample-label" id="room-counter">Residence 1 of 5</span>
+          <h2 class="room-name" id="room-name">Forest Villa</h2>
+          <p class="room-desc" id="room-desc"></p>
+          <dl class="room-meta" id="room-meta"></dl>
+          <div class="quote-controls">
+            <button class="circle-button" id="room-prev" aria-label="Previous residence">←</button>
+            <button class="circle-button" id="room-next" aria-label="Next residence">→</button>
+            <button class="outline-button small" data-open-booking>Reserve this residence <span>↗</span></button>
+          </div>
+        </div>
+        <div class="card-stack" id="card-stack"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCES -->
+    <section id="experiences" class="work section-space">
+      <div class="work-heading reveal"><span>Dining</span><span>Wellness</span><span>Experiences</span></div>
+      <div class="bento-grid" id="bento-grid"></div>
+    </section>
+
+    <!-- GUEST WORDS -->
+    <section class="testimonials section-space" aria-label="Guest words">
+      <p class="section-eyebrow reveal">Guest words</p>
+      <div class="guest-quote">
+        <blockquote id="quote-text"></blockquote>
+        <p class="quote-name" id="quote-name"></p>
+        <p class="quote-role" id="quote-role"></p>
+        <div class="quote-controls center">
+          <button class="circle-button" id="quote-prev" aria-label="Previous">←</button>
+          <span class="quote-counter" id="quote-counter"></span>
+          <button class="circle-button" id="quote-next" aria-label="Next">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAY -->
+    <section id="stay" class="join">
+      <div class="orbit" id="orbit" aria-hidden="true"></div>
+      <div class="join-copy">
+        <p class="section-eyebrow">Reservations</p>
+        <h2 class="reveal">Stay a little longer</h2>
+        <button class="outline-button" data-open-booking>Check availability <span>↗</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-wordmark">
+      <span class="reveal">arunika</span>
+      <span class="reveal">retreat</span>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-links">
+        <a href="#stay" data-open-booking>Reservations</a>
+        <a href="#">Instagram</a>
+        <a href="#">Journal</a>
+        <a href="mailto:stay@arunika.example">stay@arunika.example</a>
+      </div>
+      <div class="footer-links">
+        <span>Jl. Raya Munduk, Buleleng, Bali</span>
+        <span>Arunika Retreat © 2026</span>
+        <button type="button" id="motion-toggle">Pause motion</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Philosophy dialog -->
+  <dialog id="principle-dialog">
+    <button class="circle-button light" data-p-nav="-1" aria-label="Previous">←</button>
+    <div class="principle-modal-card">
+      <img class="principle-modal-image" id="pm-img" alt="">
+      <div class="principle-modal-copy">
+        <span class="principle-modal-number" id="pm-num">01</span>
+        <h2 id="pm-title"></h2>
+        <p id="pm-text"></p>
+      </div>
+      <button class="dialog-close" data-close aria-label="Close">✕</button>
+    </div>
+    <button class="circle-button light" data-p-nav="1" aria-label="Next">→</button>
+  </dialog>
+
+  <!-- Experience dialog -->
+  <dialog id="exp-dialog" class="exp-dialog">
+    <div class="project-copy">
+      <span class="small-label" id="ex-cat"></span>
+      <h2 id="ex-title"></h2>
+      <p id="ex-text"></p>
+      <ul class="ex-list" id="ex-list"></ul>
+      <button class="outline-button" data-open-booking>Plan your stay <span>↗</span></button>
+    </div>
+    <div class="project-art"><img id="ex-img" alt=""></div>
+    <button class="dialog-close" data-close aria-label="Close">✕</button>
+  </dialog>
+
+  <!-- Booking dialog -->
+  <dialog id="booking-dialog" class="booking-dialog">
+    <form class="booking-form" id="booking-form" method="dialog">
+      <span class="small-label">Reservations</span>
+      <h2>Begin your slow escape</h2>
+      <div class="field-grid">
+        <label>Arrival<input type="date" name="in" required></label>
+        <label>Departure<input type="date" name="out" required></label>
+        <label>Guests
+          <select name="guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option></select>
+        </label>
+        <label>Residence
+          <select name="room" id="booking-room"></select>
+        </label>
+        <label class="full">Anything we should know?<textarea name="note" rows="3" placeholder="Celebrations, dietary needs, arrival time…"></textarea></label>
+      </div>
+      <button type="submit" class="outline-button solid">Send request <span>↗</span></button>
+    </form>
+    <div class="booking-done" id="booking-done" hidden>
+      <span class="small-label">Thank you</span>
+      <h2>Your host will write to you within the hour.</h2>
+      <p>Until then, take a slow breath. The valley will wait.</p>
+      <button class="outline-button" data-close>Close</button>
+    </div>
+    <button class="dialog-close" data-close aria-label="Close">✕</button>
+  </dialog>
+
+  <script src="vendor/lenis.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
